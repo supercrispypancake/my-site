@@ -1,77 +1,107 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NagardCicnavoj</title>
+    <title>Dragon — Developer</title>
     <link rel="stylesheet" href="css/styles.css">
     <link rel="icon" href="favicon.ico">
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400&family=Montserrat:wght@400;600;700&family=Sacramento&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   </head>
 
   <body>
-    <div class="top-container">
-      <img class="top-cloud" src="images/cloud.png" alt="cloud-img">
-      <h1>I'm Dragon.</h1>
-      <p>a <span class="web">web</span> kurac</p>
-      <img class="bottom-cloud" src="images/cloud.png" alt="cloud-img">
-      <img class="mountain-img" src="images/mountain.png" alt="mountain-img">
-    </div>
+    <div class="page">
+      <header class="hero">
+        <p class="eyebrow">nagardcicnavoj // single-page build</p>
+        <h1>I'm Dragon.</h1>
+        <p class="tagline">A <span class="accent">web</span> developer turning caffeine, bugs, and mild existential dread into working code.</p>
+        <nav class="nav" aria-label="Primary">
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
 
-    <div class="middle-container">
-      <!-- Intro Section -->
-      <div class="section">
-        <img class="circle-img" src="images/sve.png" alt="ghost">
-        <h2>Howdy!</h2>
-        <p class="intro">My name is Dragan. I am a World Bullshiter. Founder and CTO of Whathaveyoudonetomysexybigpimple.com</p>
-      </div>
+      <main>
+        <section class="section intro-block" aria-labelledby="about-heading">
+          <div class="about-row">
+            <img class="avatar" src="images/sve.png" alt="Dragon avatar">
+            <div>
+              <h2 id="about-heading">Howdy.</h2>
+              <p class="lead">
+                I'm Dragan—world-class bullshitter and self-appointed CTO of <em>Whathaveyoudonetomysexybigpimple.com</em>. Currently keeping things simple with one page, zero fluff, and code that hopefully compiles on the second try.
+              </p>
+            </div>
+          </div>
+        </section>
 
-      <hr>
+        <hr>
 
-      <!-- Projects Section (easy to add more .card blocks later) -->
-      <!-- Inside your Projects section card -->
-      <div class="section">
-        <h2>Projects.</h2>
-        <div class="card">
-          <h3>Coding Projects — Coming Soon</h3>
-          <p>Collecting and polishing small builds and experiments here as I go.</p>
-          <a href="https://github.com/supercrispypancake" target="_blank" rel="noopener">View GitHub Profile</a>
+        <section id="projects" class="section" aria-labelledby="projects-heading">
+          <div class="section-head">
+            <h2 id="projects-heading">Projects</h2>
+            <span class="mono-note">WIP — shipping as things get finished</span>
+          </div>
+
+          <div class="project-list">
+            <article class="card">
+              <div class="card-top">
+                <h3>Personal Landing Page</h3>
+                <span class="tag">HTML / CSS</span>
+              </div>
+              <p>A stripped-down single-page portfolio built to hold actual work and contact info instead of gathering dust.</p>
+              <a class="card-link" href="https://github.com/supercrispypancake" target="_blank" rel="noopener">GitHub profile →</a>
+            </article>
+
+            <article class="card">
+              <div class="card-top">
+                <h3>Next Build (Loading...)</h3>
+                <span class="tag">TBD</span>
+              </div>
+              <p>Placeholder reserved for whatever tool, script, or web experiment survives past idea stage.</p>
+              <a class="card-link" href="mailto:ajdekurve@gmail.com">Pitch an idea →</a>
+            </article>
+          </div>
+        </section>
+
+        <hr>
+
+        <section id="skills" class="section" aria-labelledby="skills-heading">
+          <h2 id="skills-heading">Skills</h2>
+          <div class="skill-grid">
+            <div class="skill-card">
+              <img class="skill-icon" src="images/web-development.png" alt="Web development icon">
+              <div>
+                <h3>Problem Solving &amp; Dev</h3>
+                <p>I like puzzles, which is why I voluntarily argue with layout boxes and browser quirks.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <hr>
+
+        <section id="contact" class="section contact-block" aria-labelledby="contact-heading">
+          <h2 id="contact-heading">Contact</h2>
+          <p class="lead">Got a project, a question, or just want to say something mildly entertaining? Reach out.</p>
+          <div class="actions">
+            <a class="btn-primary" href="mailto:ajdekurve@gmail.com">Email Me</a>
+            <a class="btn-secondary" href="https://github.com/supercrispypancake" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer-inner">
+          <div class="footer-links">
+            <a href="https://github.com/supercrispypancake" target="_blank" rel="noopener">GitHub</a>
+            <a href="mailto:ajdekurve@gmail.com">ajdekurve@gmail.com</a>
+          </div>
+          <p class="copyright">© 2026 Dragan Jovancic</p>
         </div>
-      </div>
-
-      <hr>
-
-      <!-- Skills Section -->
-      <div class="section">
-        <h2>My Skills.</h2>
-        <div class="row">
-          <img class="icon-img" src="images/web-development.png" alt="web-pic">
-          <h3>Learning &amp; Development</h3>
-          <p>I've always loved solving various problems and puzzles. I think the closest to satisfy that is through programming.</p>
-        </div>
-        <div class="row">
-          <img class="icon-img" src="images/dragon.png" alt="web-pic2">
-          <h3>My Hobbies</h3>
-          <p>I like eating spicy food.</p>
-        </div>
-      </div>
-
-      <hr>
-
-      <!-- Contact Section -->
-      <div class="section">
-        <h2>Get In Touch</h2>
-        <h3>Contact</h3>
-        <p class="contact-msg">Holla at me.</p>
-        <a class="BUTTON_PJA" href="mailto:ajdekurve@gmail.com">CONTACT ME</a>
-      </div>
-    </div>
-
-    <div class="bottom-container">
-      <a class="footer-link" href="https://www.linkedin.com/">LinkedIn</a>
-      <a class="footer-link" href="https://twitter.com/">Twitter</a>
-      <a class="footer-link" href="https://www.appbrewery.co/">Website</a>
-      <p class="copyright">© 2026 Dragan Jovancic.</p>
+      </footer>
     </div>
   </body>
 </html>
