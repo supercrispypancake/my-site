@@ -3,139 +3,195 @@ body {
   margin: 0;
   text-align: center;
   font-family: 'Merriweather', serif;
+  line-height: 1.7;
 }
 
 h1 {
-  margin: 50px auto 0 auto;
+  margin: 40px auto 0;
   font-family: 'Sacramento', cursive;
-  font-size: 90px;
+  font-size: clamp(3.5rem, 8vw, 5.625rem);
+  line-height: 1.15;
   color: #66BFBF;
 }
 
 h2 {
   font-family: 'Montserrat', sans-serif;
-  font-size: 40px;
+  font-size: clamp(1.75rem, 4vw, 2.5rem);
   color: #66BFBF;
-  font-weight: normal;
+  font-weight: 600;
   padding-bottom: 10px;
 }
 
 h3 {
   color: #11999E;
   font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  margin-top: 0;
 }
 
 p {
   line-height: 2;
 }
 
-hr{
+hr {
   border: dotted #EAF6F6 6px;
   border-bottom: none;
-  width: 4%;
-  margin: 100px auto;
+  width: 60px;
+  margin: 90px auto;
 }
 
-a{
-  color: #11999e;
-  font-family: 'Montserrat' sans-serif;
-  margin: 10px 20px;
+a {
+  color: #11999E;
+  font-family: 'Montserrat', sans-serif;
+  text-decoration: none;
 }
 
-a:hover{
-  color: #eaf6f6;
-}
-
-
-img{
-  border-radius: 50%;
-}
 .top-container {
   background-color: #d4ebd0;
   position: relative;
-  padding-top: 100px;
+  padding-top: 90px;
+  overflow: hidden;
 }
 
-.middle-container {
-  margin: 100px 0;
-}
-
-.bottom-container {
-  background-color: #66bfbf;
-  padding: 50px 0 20px;
-}
-
-.skill-row {
-  width: 50%;
-  margin: 100px auto 100px auto;
-  text-align: left;
+.subtitle {
+  font-size: 1.25rem;
+  margin-top: 8px;
 }
 
 .web {
-  font-size: 20px;
-  color: red;
+  font-size: 1.25rem;
+  color: #e03131;
+  text-decoration: underline;
 }
 
-.intro {
-  width: 30%;
-  margin: auto;
+.mountain {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 24px auto 0;
 }
 
 .top-cloud {
   position: absolute;
-  right: 300px;
-  top: 40px;
+  right: 18%;
+  top: 36px;
+  max-width: 140px;
 }
 
 .bottom-cloud {
   position: absolute;
-  left: 300px;
-  bottom: 250px;
+  left: 18%;
+  bottom: 45%;
+  max-width: 140px;
 }
 
-.web-dev {
-  width: 25%;
-  float: left;
-  margin-right: 30px;
+.middle-container {
+  margin: 90px 0;
 }
 
-.web-dev2 {
-  width: 25%;
-  float: right;
-  margin-left: 10%
+.avatar {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
 }
 
-.contact-msg{
-  width: 40%;
-  margin: 40px auto 60px;
+.intro {
+  max-width: 520px;
+  width: 90%;
+  margin: 0 auto;
 }
 
-.copyright{
-color: #eaf6f6;
-font-size: 12px;
-padding: 20px 0;
-
-
+.skill-row {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  max-width: 720px;
+  width: 90%;
+  margin: 70px auto;
+  text-align: left;
 }
 
-.BUTTON_PJA {
-  background:linear-gradient(to bottom, #11cdd4 5%, #11999e 100%);
-	background-color:#11cdd4;
-	border-radius:8px;
-	display:inline-block;
-	cursor:pointer;
-	color:#ffffff;
-	font-family:Montserrat;
-	font-size:20px;
-	font-weight:bold;
-	padding:10px 20px 10px 20px;
-	text-decoration:none;
+.skill-img {
+  width: 140px;
+  height: 140px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 50%;
 }
-.myButton:hover {
-	background:linear-gradient(to bottom, #378de5 5%, #79bbff 100%);
-	background-color:#30e3cb;
+
+.skill-text {
+  flex: 1;
 }
-.myButton:active {
-	position:relative;
-	top:1px;
+
+.contact-msg {
+  max-width: 480px;
+  width: 90%;
+  margin: 24px auto 40px;
+}
+
+.btn-contact {
+  background: linear-gradient(to bottom, #11cdd4 5%, #11999e 100%);
+  background-color: #11cdd4;
+  border-radius: 8px;
+  display: inline-block;
+  cursor: pointer;
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 12px 24px;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.btn-contact:hover {
+  background: linear-gradient(to bottom, #30e3cb 5%, #2bc4ad 100%);
+  transform: translateY(-1px);
+}
+
+.btn-contact:active {
+  position: relative;
+  top: 1px;
+  transform: none;
+}
+
+.bottom-container {
+  background-color: #66bfbf;
+  padding: 48px 16px 24px;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.footer-link {
+  color: #11999E;
+  font-weight: 600;
+}
+
+.footer-link:hover {
+  color: #eaf6f6;
+}
+
+.copyright {
+  color: #eaf6f6;
+  font-size: 0.8rem;
+  padding-top: 24px;
+  margin-bottom: 0;
+}
+
+@media (max-width: 640px) {
+  .skill-row {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+  }
+
+  .top-cloud,
+  .bottom-cloud {
+    max-width: 90px;
+  }
 }
