@@ -9,6 +9,7 @@ h1 {
   margin: 50px auto 0 auto;
   font-family: 'Sacramento', cursive;
   font-size: 90px;
+  line-height: 1.15;
   color: #66BFBF;
 }
 
@@ -16,48 +17,114 @@ h2 {
   font-family: 'Montserrat', sans-serif;
   font-size: 40px;
   color: #66BFBF;
-  font-weight: normal;
+  font-weight: 600;
   padding-bottom: 10px;
 }
 
 h3 {
   color: #11999E;
   font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
 }
 
 p {
   line-height: 2;
 }
 
-hr{
+hr {
   border: dotted #EAF6F6 6px;
   border-bottom: none;
-  width: 4%;
-  margin: 100px auto;
+  width: 60px;
+  margin: 80px auto;
 }
 
-a{
-  color: #11999e;
-  font-family: 'Montserrat' sans-serif;
+a {
+  color: #11999E;
+  font-family: 'Montserrat', sans-serif;
   margin: 10px 20px;
+  text-decoration: none;
 }
 
-a:hover{
-  color: #eaf6f6;
+a:hover {
+  color: #EAF6F6;
 }
 
-
-img{
+.circle-img {
   border-radius: 50%;
 }
+
+.mountain-img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
 .top-container {
   background-color: #d4ebd0;
   position: relative;
   padding-top: 100px;
+  overflow: hidden;
 }
 
 .middle-container {
-  margin: 100px 0;
+  margin: 80px 0;
+}
+
+.section {
+  width: 50%;
+  min-width: 280px;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.row {
+  margin: 50px auto;
+}
+
+.icon-img {
+  display: block;
+  width: 120px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+}
+
+.card {
+  background-color: #f7fbfa;
+  border: 1px solid #d4ebd0;
+  border-radius: 10px;
+  padding: 24px;
+  margin: 24px auto;
+}
+
+.card a:hover {
+  color: #0b6e72;
+  text-decoration: underline;
+}
+
+.web {
+  font-size: 20px;
+  color: #e03131;
+}
+
+.intro,
+.contact-msg {
+  max-width: 480px;
+  margin: 20px auto 35px;
+}
+
+.top-cloud {
+  position: absolute;
+  right: 20%;
+  top: 40px;
+  max-width: 140px;
+}
+
+.bottom-cloud {
+  position: absolute;
+  left: 20%;
+  bottom: 45%;
+  max-width: 140px;
 }
 
 .bottom-container {
@@ -65,77 +132,52 @@ img{
   padding: 50px 0 20px;
 }
 
-.skill-row {
-  width: 50%;
-  margin: 100px auto 100px auto;
-  text-align: left;
-}
-
-.web {
-  font-size: 20px;
-  color: red;
-}
-
-.intro {
-  width: 30%;
-  margin: auto;
-}
-
-.top-cloud {
-  position: absolute;
-  right: 300px;
-  top: 40px;
-}
-
-.bottom-cloud {
-  position: absolute;
-  left: 300px;
-  bottom: 250px;
-}
-
-.web-dev {
-  width: 25%;
-  float: left;
-  margin-right: 30px;
-}
-
-.web-dev2 {
-  width: 25%;
-  float: right;
-  margin-left: 10%
-}
-
-.contact-msg{
-  width: 40%;
-  margin: 40px auto 60px;
-}
-
-.copyright{
-color: #eaf6f6;
-font-size: 12px;
-padding: 20px 0;
-
-
+.copyright {
+  color: #eaf6f6;
+  font-size: 12px;
+  padding: 20px 0;
 }
 
 .BUTTON_PJA {
-  background:linear-gradient(to bottom, #11cdd4 5%, #11999e 100%);
-	background-color:#11cdd4;
-	border-radius:8px;
-	display:inline-block;
-	cursor:pointer;
-	color:#ffffff;
-	font-family:Montserrat;
-	font-size:20px;
-	font-weight:bold;
-	padding:10px 20px 10px 20px;
-	text-decoration:none;
+  background: linear-gradient(to bottom, #11cdd4 5%, #11999e 100%);
+  background-color: #11cdd4;
+  border-radius: 8px;
+  display: inline-block;
+  cursor: pointer;
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 18px;
+  font-weight: bold;
+  padding: 12px 24px;
+  text-decoration: none;
 }
-.myButton:hover {
-	background:linear-gradient(to bottom, #378de5 5%, #79bbff 100%);
-	background-color:#30e3cb;
+
+.BUTTON_PJA:hover {
+  background: linear-gradient(to bottom, #30e3cb 5%, #2bc4ad 100%);
+  background-color: #30e3cb;
+  color: #ffffff;
 }
-.myButton:active {
-	position:relative;
-	top:1px;
+
+.BUTTON_PJA:active {
+  position: relative;
+  top: 1px;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 60px;
+  }
+
+  h2 {
+    font-size: 30px;
+  }
+
+  .section {
+    width: 88%;
+  }
+
+  .top-cloud,
+  .bottom-cloud {
+    max-width: 85px;
+  }
 }
